@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+ 
+<body>
+<style>
+   body {
+    background-image: url(books.jpg);
+        height: 5vh;
+        background-size: cover;
+        background-position: center;
+
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f4f4f4;
+            color: white;
+        }
+
+        header {
+            background-color: #333;
+            color: #fff;
+            padding: 1em 0;
+            text-align: center;
+        }
+
+        nav {
+            background-color: #444;
+            color: #fff;
+            padding: 0.5em 0;
+            text-align: center;
+        }
+
+        nav a {
+            color: #fff;
+            text-decoration: none;
+            padding: 0.5em 1em;
+            display: inline-block;
+        }
+
+        .container {
+            width: 80%;
+            margin: 20px auto;
+            overflow: hidden;
+        }
+
+        .book {
+            width: 20%;
+            float: left;
+            margin: 10px;
+            padding: 10px;
+            border: 1px solid #ddd;
+            background-color: #fff;
+            text-align: center;
+        }
+
+        .book img {
+            width: 100%;
+            height: auto;
+            margin-bottom: 10px;
+        }
+
+        footer {
+            background-color: #333;
+            color: #fff;
+            text-align: center;
+            padding: 1em 0;
+            position: fixed;
+            bottom: 0;
+            width: 100%;
+        }
+         .dropdown {
+    position: relative;
+    display: inline-block;
+}
+
+.dropdown-button {
+    background-color: #f9f9f9;
+    color: #333;
+    padding: 10px 16px;
+    font-size: 13px;
+    border: none;
+    cursor: pointer;
+    border-radius: 4px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    min-width: 180px;
+}
+
+.dropdown-button .arrow {
+    margin-left: 8px;
+}
+
+.dropdown-content {
+    display: none;
+    position: absolute;
+    background-color: #fff;
+    min-width: 100px;
+    box-shadow: 0px 8px 16px 0px rgba(0,0,0,0.2);
+    z-index: 1;
+    border-radius: 4px;
+    right: 0; /* Para lumabas sa kanan */
+}
+
+.dropdown-content a {
+    color: #333;
+    padding: 12px 16px;
+    text-decoration: none;
+    display: block;
+    border-bottom: 1px solid #eee;
+}
+
+.dropdown-content a:hover {
+    background-color: #ddd;
+}
+
+/* Show the dropdown menu on hover */
+.dropdown:hover .dropdown-content {
+    display: block;
+}
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Book Lover's Hub</h1>
+        <p><i>Your ultimate destination for books recommendations and reviews</p></i>
+    </header>
+
+    <nav>
+        <a href="newfront.html">Home</a>
+        <a href="galery1.html">Books</a>
+        <a href="page2.html">New Releases</a>
+        <a href="Authors.html">Authors</a>
+        <a href="contact.html">Contact</a>
+        <a href="feedback.html">feedback</a>
+        
+         <div class="dropdown">
+            <button class="dropdown-button">Browse <span class="arrow">&#9660;</span></button>
+            <div class="dropdown-content">
+                <a href="bookcover1.html">Fiction</a>
+                <a href="#">Non-fiction</a>
+                <a href="#">Drama</a>
+                <a href="#">Fantasy</a>
+                <a href="#">Mystery</a>
+                <a href="#">Horror</a>
+                <a href="#">Romance</a>
+                <a href="#">Comedy</a>
+            </div>
+
+    </nav>
+          <div class="container">
+            <h2>New Releases</h2>
+            <div class="book">
+                <img src="r5.jpeg" alt="New Book 1">
+                <h3>The Midnight Library</h3>
+                <p>Matt Haig</p>
+                <p>Published: August 2020</p>  <!-- Add publication date  -->
+                <a href="https://share.google/lQ69ltpbehP3EEoJE">Read More</a>       <!-- Link to book details page -->
+            </div>
+            <div class="book">
+                <img src="r6.jpeg" alt="New Book 2">
+                <h3>Project Hail Mary</h3>
+                <p>Andy Weir</p>
+                <p>Published: May 2021</p>
+                <a href="https://www.google.com/search?sa=X&sca_esv=4acce884baa46368&rlz=1CAXGER_enKW1099&sxsrf=AE3TifNc2ZhAeiDSE8PkI2gbGLzpcRiVvw:1761112543256&q=Project+Hail+Mary+(film)&si=AMgyJEuJ9LO9fEldowAiSPVZwE1yNt005fFn8_v7u3nGVoXCXk-KaqItpjdZspvsiMSr0R5UUMTR9ekyexUoYORXKm1ev48KSHBDvga5F0ZormBbvmnqP1RiO9zkM31UVyWCLm4Zn25lPCDQHwRO_mHrZWMpX8ogIQJ9ZwJMGw7FGx7ue4w_rosJgTr2oLNGY3vJ0x0hFEYx&ved=2ahUKEwiXobO8j7eQAxUGrlYBHXJDLfoQ3LoBegQIBhAB">Read More</a>
+            </div>
+            <!-- Add more new releases here -->
+        </div>
+
+
+
+
+        </body>
+      </html>

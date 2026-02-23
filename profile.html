@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body></body>
+    <style>
+     .books-container {
+    display: flex; /* Para maging horizontal ang layout */
+    overflow-x: auto; /* Para magkaroon ng horizontal scroll */
+    white-space: nowrap; /* Para hindi mag-wrap ang mga item */
+    padding: 10px; /* Optional: Para may space sa gilid */
+}
+
+.book {
+    width: 200px; /* Adjust ang width base sa iyong design */
+    margin-right: 10px; /* Optional: Para may space sa pagitan ng mga libro */
+    flex: 0 0 auto; /* Para hindi mag-stretch ang mga item */
+}
+
+.book img {
+    width: 100%; /* Para mag-fit ang image sa loob ng container */
+    height: auto;
+}
+</style>
+<body>
+    <div class="books-container">
+        <div class="book">
+            <img src="r1.jpeg" alt="Book 1">
+            <p>Title of Book 1</p>
+        </div>
+        <div class="book">
+            <img src="r2.jpeg" alt="Book 2">
+            <p>Title of Book 2</p>
+        </div>
+        <div class="book">
+            <img src="r3.jpeg" alt="Book 3">
+            <p>Title of Book 3</p>
+        </div>
+        <!-- Dagdag pang mga libro dito -->
+    </div>
+</body>
+</body>
+</html>

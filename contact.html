@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Navigation with Contact Info</title>
+    <style>
+         body {
+            background-image: url(books.jpg);
+        height: 5vh;
+        background-size: cover;
+        background-position: center;
+
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f4f4f4;
+            color: white;
+        }
+
+        header {
+            background-color: #333;
+            color: #fff;
+            padding: 1em 0;
+            text-align: center;
+        }
+
+        nav {
+            background-color: #444;
+            color: #fff;
+            padding: 0.5em 0;
+            text-align: center;
+        }
+
+        nav a {
+            color: #fff;
+            text-decoration: none;
+            padding: 0.5em 1em;
+            display: inline-block;
+        }
+
+        .container {
+            width: 80%;
+            margin: 20px auto;
+            overflow: hidden;
+        }
+
+        .book {
+            width: 20%;
+            float: left;
+            margin: 10px;
+            padding: 10px;
+            border: 1px solid #ddd;
+            background-color: #fff;
+            text-align: center;
+        }
+
+        .book img {
+            width: 100%;
+            height: auto;
+            margin-bottom: 10px;
+        }
+
+        footer {
+            background-color: #333;
+            color: #fff;
+            text-align: center;
+            padding: 1em 0;
+            position: fixed;
+            bottom: 0;
+            width: 250%;
+        }
+        /* CONTACT SECTION */
+        .contact-section {
+            max-width: 600px;
+            margin: 50px auto;
+            background: rgba(0, 0, 0, 0.6);
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.5);
+        }
+
+        .contact-section h2 {
+            text-align: center;
+            margin-bottom: 15px;
+        }
+
+        .contact-info {
+            line-height: 1.8;
+            font-size: 16px;
+        }
+
+        .contact-info strong {
+            display: inline-block;
+            width: 80px;
+        }
+
+        .contact-section a {
+            color: #4dd2ff;
+            text-decoration: none;
+        }
+
+        .contact-section a:hover {
+            text-decoration: underline;
+        }
+          .dropdown {
+    position: relative;
+    display: inline-block;
+}
+
+.dropdown-button {
+    background-color: #f9f9f9;
+    color: #333;
+    padding: 10px 16px;
+    font-size: 13px;
+    border: none;
+    cursor: pointer;
+    border-radius: 4px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    min-width: 180px;
+}
+
+.dropdown-button .arrow {
+    margin-left: 8px;
+}
+
+.dropdown-content {
+    display: none;
+    position: absolute;
+    background-color: #fff;
+    min-width: 100px;
+    box-shadow: 0px 8px 16px 0px rgba(0,0,0,0.2);
+    z-index: 1;
+    border-radius: 4px;
+    right: 0; /* Para lumabas sa kanan */
+}
+
+.dropdown-content a {
+    color: #333;
+    padding: 12px 16px;
+    text-decoration: none;
+    display: block;
+    border-bottom: 1px solid #eee;
+}
+
+.dropdown-content a:hover {
+    background-color: #ddd;
+}
+
+/* Show the dropdown menu on hover */
+.dropdown:hover .dropdown-content {
+    display: block;
+}
+        
+
+    </style>
+</head>
+<body>
+    <nav>
+        <a href="newfront.html">Home</a>
+        <a href="galery1.html">Books</a>
+        <a href="page2.html">New Releases</a>
+        <a href="Authors.html">Authors</a>
+        <a href="contact.html">Contact</a>
+        <a href="feedback.html">feedback</a>
+
+         <div class="dropdown">
+            <button class="dropdown-button">Browse <span class="arrow">&#9660;</span></button>
+            <div class="dropdown-content">
+                <a href="bookcover1.html">Fiction</a>
+                <a href="#">Non-fiction</a>
+                <a href="#">Drama</a>
+                <a href="#">Fantasy</a>
+                <a href="#">Mystery</a>
+                <a href="#">Horror</a>
+                <a href="#">Romance</a>
+                <a href="#">Comedy</a>
+            </div>
+    </nav>
+    <!-- contact  -->
+    <div class="contact-section">
+        <h2>Contact Information</h2>
+        <div class="contact-info">
+            <p><strong>Email:</strong> <a href="">booklovershub@gmail.com</a></p>
+            <p><strong>Phone:</strong> <a href="#">+63 0936 789 2523</a></p>
+            <p><strong>Address:</strong><a href="" >barangay mabini, Santiago City,Isabela, Philippines</p></a>
+            <p><strong>Facebook:</strong> <a href="https://facebook.com/yourpage" target="_blank">BookLover'sHub.com</a></p>
+        </div>
+    </div>
+
+</body>
+</html>

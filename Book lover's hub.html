@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+<style type="text/css">
+        body
+    {
+        background-image: url(rose.jpg);
+        height: 5vh;
+        background-size: cover;
+        background-position: center;
+    }
+    
+    li {
+        float: left;
+    }
+    ul li{
+        list-style: none;
+    
+    }
+    
+    li a {
+        display: inline-block;
+        color: rgb(247, 247, 250);
+        text-align: center;
+        padding: 13px;
+        text-decoration: none;
+    }
+    
+    ul li ul.dropdown li {
+        display:block;
+    }
+    ul li ul.dropdown {
+        width: 80%;
+        background: none;
+        position: absolute;
+        z-index: 999;
+        display: none;
+    }
+    ul li a:hover {
+        background:1126C66;
+    }
+    ul li:hover ul.dropdown{
+        display:block;
+    }
+    * {
+      box-sizing: border-box;
+    }
+    
+    body {
+      margin: 0%;
+    }
+    /* Style the top navigation bar */
+    .topnav {
+      overflow: hidden;
+      background-color:black;
+      width: 180px;
+    }
+    
+    /* Style the topnav links */
+    .topnav a {
+      float: left;
+      display: block;
+      color: #141212;
+      text-align: center;
+      padding: 14px 16px;
+      text-decoration: none;
+    }
+    
+    /* Change color on hover */
+    .topnav a:hover {
+      background-color:#ddd;
+      color:black;
+    }
+    .button {
+      background-color: #04AA6D; /* Green */
+      border: none;
+      color: rgb(231, 226, 226);
+      padding: 15px 32px;
+      text-align: center;
+      text-decoration: none;
+      display: inline-block;
+      font-size: 16px;
+    }
+    a:hover {
+      background-color: rgb(18, 19, 18);
+    }  
+</style>
+
+</head>
+<body>
+    <div>    
+        <ul>   
+          <div class="topnav"></div>
+          <li><b><a href= "Book lover's hub.html" target="_blank"class="topnav" class="button">Home</a></b></li> 
+          <ul>       
+            <li>
+                         <B> <a href="about.html" class="topnav">About </a></B>
+                         <ul class="dropdown">
+                        <b><a href="">Book reviews</a></b>
+                        <br>
+                         <b><a href="">Literary insight </a></b>
+                         <br>
+                         <b><a href="">Personalized Recommendations</a></b>
+                         <br>
+                         <b><a href="">Upcoming Release</a></b>
+                            </ul>
+                        </li>
+          <li><b><a href="galery1.html" class="topnav">Books</a></b></li>
+          <li><b><a href="contact.html" class="topnav">Contact Us</a></b></li>
+        </ul>
+
+</body>
+</html>
